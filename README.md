@@ -7,7 +7,7 @@ By running under your Git identity, this system automatically maintains your Git
 <!-- CYBER_ALERT_START -->
 > [!WARNING]
 > **Latest Cybersecurity Alert (2026-12-16):**
-> **[Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)** (Source: *BleepingComputer*)
+> **[Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/)** (Source: *BleepingComputer*)
 >
 > A detailed breakdown, including security engineering mitigation steps and career skill-building exercises, has been posted in [news/2026-12-16-news.md](news/2026-12-16-news.md). Check the [Threat Intel Dashboard](index.html) for interactive updates!
 <!-- CYBER_ALERT_END -->
